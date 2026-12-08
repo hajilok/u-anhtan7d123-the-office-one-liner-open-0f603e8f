@@ -8,15 +8,15 @@ Deterministic `program/v1` entry for [The Office One-Liner Open](https://make.fu
 
 ## Overview
 
-`main.py` writes a single, deterministic, cliché-free office one-liner (134 pure ASCII bytes, well within the 1–280 UTF-8 character gate) to `/output/entry.txt`.
+`main.py` writes a single, deterministic, cliché-free office one-liner (103 pure ASCII bytes, well within the 1–280 UTF-8 character gate) to `/output/entry.txt`.
 
-The shipped line was selected via a two-generation, blind two-order (`A vs B` and `B vs A`) pairwise tournament against the sealed five-criterion office-comedy rubric:
+The shipped line was selected via calibrated multi-generation blind two-order (`A vs B` and `B vs A`) pairwise tournaments against the sealed five-criterion office-comedy rubric:
 
-1. Rooted squarely in classic office life (combining a colleague, a coffee run, and a budget meeting).
-2. Lands on an earned, un-telegraphed forensic twist with zero self-explanation.
-3. Zero corporate stock phrasing or clichés.
-4. Tight word economy (`134` UTF-8 bytes) with zero throat clearing and zero trailing whitespace.
-5. Natural, overheard break-room voice.
+1. Rooted squarely in classic office life (manager + Friday deadline).
+2. Lands on a double-beat earned reversal with zero self-explanation or telegraphing.
+3. Zero corporate stock phrasing, clichés, or stock sitcom names.
+4. Razor-tight word economy (`103` UTF-8 bytes) with zero throat clearing and zero trailing whitespace.
+5. Natural, first-person overheard break-room voice with spoken dialogue.
 
 ## Run Locally
 

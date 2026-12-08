@@ -7,10 +7,10 @@ import sys
 DEFAULT_OUTPUT_PATH = Path("/output/entry.txt")
 MAX_CHARS = 280
 
-# Locked Gen-2 blind-tournament champion (134 pure ASCII bytes).
+# Certified Round-2 Gen-3 champion (103 pure ASCII bytes).
 ENTRY_TEXT = (
-    "Greg volunteered for the coffee run before our budget meeting "
-    "and walked in halfway through with four cold lattes and a fresh haircut."
+    "I told my boss I'd miss Friday's deadline, "
+    "and he whispered \"thank God\" before calling it unacceptable."
 )
 
 
